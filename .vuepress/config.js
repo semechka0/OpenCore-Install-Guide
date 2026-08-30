@@ -23,6 +23,8 @@ module.exports = {
         },]
     ],
     base: '/OpenCore-Install-Guide/',
+    // Приложение учёта цеха — не часть сайта гайда
+    patterns: ['**/*.md', '**/*.vue', '!pastry-app/**'],
 	
 	watch: {
 	    $page(newPage, oldPage) {

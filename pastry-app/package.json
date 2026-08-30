@@ -1,0 +1,17 @@
+{
+  "name": "pastry-shop-ops",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учёт кондитерского цеха: склад, полуфабрикаты, техкарты, производство, списания, инвентаризация",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "seed": "node --no-warnings src/seed.js",
+    "reset": "node --no-warnings src/seed.js --reset",
+    "test": "node --no-warnings --test test/*.test.js"
+  }
+}
